@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="550" viewBox="0 0 900 550" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+<rect width="900" height="550" fill="#ffffff"/>
+<text x="450.0" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">PageRank Top-15 核心用户（damping=0.85）</text>
+<text x="140" y="80" text-anchor="end" font-size="12" fill="#374151">uid=35</text>
+<rect x="150" y="64" width="690.0" height="20" rx="3" fill="#2f6fed"/>
+<text x="848.0" y="80" font-size="12" fill="#374151">0.015024</text>
+<text x="140" y="110" text-anchor="end" font-size="12" fill="#374151">uid=2642</text>
+<rect x="150" y="94" width="494.5" height="20" rx="3" fill="#2f6fed"/>
+<text x="652.5" y="110" font-size="12" fill="#374151">0.010767</text>
+<text x="140" y="140" text-anchor="end" font-size="12" fill="#374151">uid=1810</text>
+<rect x="150" y="124" width="320.0" height="20" rx="3" fill="#2f6fed"/>
+<text x="478.0" y="140" font-size="12" fill="#374151">0.006968</text>
+<text x="140" y="170" text-anchor="end" font-size="12" fill="#374151">uid=2028</text>
+<rect x="150" y="154" width="310.2" height="20" rx="3" fill="#2f6fed"/>
+<text x="468.2" y="170" font-size="12" fill="#374151">0.006755</text>
+<text x="140" y="200" text-anchor="end" font-size="12" fill="#374151">uid=7</text>
+<rect x="150" y="184" width="271.5" height="20" rx="3" fill="#2f6fed"/>
+<text x="429.5" y="200" font-size="12" fill="#374151">0.005912</text>
+<text x="140" y="230" text-anchor="end" font-size="12" fill="#374151">uid=905</text>
+<rect x="150" y="214" width="246.4" height="20" rx="3" fill="#2f6fed"/>
+<text x="404.4" y="230" font-size="12" fill="#374151">0.005366</text>
+<text x="140" y="260" text-anchor="end" font-size="12" fill="#374151">uid=1953</text>
+<rect x="150" y="244" width="233.4" height="20" rx="3" fill="#2f6fed"/>
+<text x="391.4" y="260" font-size="12" fill="#374151">0.005083</text>
+<text x="140" y="290" text-anchor="end" font-size="12" fill="#374151">uid=1</text>
+<rect x="150" y="274" width="230.8" height="20" rx="3" fill="#2f6fed"/>
+<text x="388.8" y="290" font-size="12" fill="#374151">0.005025</text>
+<text x="140" y="320" text-anchor="end" font-size="12" fill="#374151">uid=4172</text>
+<rect x="150" y="304" width="218.8" height="20" rx="3" fill="#2f6fed"/>
+<text x="376.8" y="320" font-size="12" fill="#374151">0.004765</text>
+<text x="140" y="350" text-anchor="end" font-size="12" fill="#374151">uid=4197</text>
+<rect x="150" y="334" width="214.2" height="20" rx="3" fill="#2f6fed"/>
+<text x="372.2" y="350" font-size="12" fill="#374151">0.004664</text>
+<text x="140" y="380" text-anchor="end" font-size="12" fill="#374151">uid=13</text>
+<rect x="150" y="364" width="196.6" height="20" rx="3" fill="#2f6fed"/>
+<text x="354.6" y="380" font-size="12" fill="#374151">0.004281</text>
+<text x="140" y="410" text-anchor="end" font-size="12" fill="#374151">uid=1018</text>
+<rect x="150" y="394" width="187.2" height="20" rx="3" fill="#2f6fed"/>
+<text x="345.2" y="410" font-size="12" fill="#374151">0.004075</text>
+<text x="140" y="440" text-anchor="end" font-size="12" fill="#374151">uid=2125</text>
+<rect x="150" y="424" width="177.9" height="20" rx="3" fill="#2f6fed"/>
+<text x="335.9" y="440" font-size="12" fill="#374151">0.003874</text>
+<text x="140" y="470" text-anchor="end" font-size="12" fill="#374151">uid=2296</text>
+<rect x="150" y="454" width="153.9" height="20" rx="3" fill="#2f6fed"/>
+<text x="311.9" y="470" font-size="12" fill="#374151">0.00335</text>
+<text x="140" y="500" text-anchor="end" font-size="12" fill="#374151">uid=202</text>
+<rect x="150" y="484" width="153.7" height="20" rx="3" fill="#2f6fed"/>
+<text x="311.7" y="500" font-size="12" fill="#374151">0.003346</text>
+<text x="495.0" y="540" text-anchor="middle" font-size="12" fill="#6b7280">PageRank 得分</text>
+</svg>

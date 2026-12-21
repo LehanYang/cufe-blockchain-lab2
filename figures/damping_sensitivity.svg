@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="190" viewBox="0 0 760 190" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+<rect width="760" height="190" fill="#ffffff"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">阻尼系数 damping 敏感性（Top1 得分）</text>
+<text x="140" y="80" text-anchor="end" font-size="12" fill="#374151">damping=0.85</text>
+<rect x="150" y="64" width="550.0" height="20" rx="3" fill="#7c3aed"/>
+<text x="708.0" y="80" font-size="12" fill="#374151">0.015024</text>
+<text x="140" y="110" text-anchor="end" font-size="12" fill="#374151">damping=0.5</text>
+<rect x="150" y="94" width="466.3" height="20" rx="3" fill="#7c3aed"/>
+<text x="624.3" y="110" font-size="12" fill="#374151">0.012737</text>
+<text x="140" y="140" text-anchor="end" font-size="12" fill="#374151">damping=0.95</text>
+<rect x="150" y="124" width="514.0" height="20" rx="3" fill="#7c3aed"/>
+<text x="672.0" y="140" font-size="12" fill="#374151">0.01404</text>
+<text x="425.0" y="180" text-anchor="middle" font-size="12" fill="#6b7280">Top1 PageRank 得分</text>
+</svg>

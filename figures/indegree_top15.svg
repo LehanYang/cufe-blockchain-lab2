@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="550" viewBox="0 0 900 550" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+<rect width="900" height="550" fill="#ffffff"/>
+<text x="450.0" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">对照：纯入度 Top-15（未按信任质量加权）</text>
+<text x="140" y="80" text-anchor="end" font-size="12" fill="#374151">uid=35</text>
+<rect x="150" y="64" width="690.0" height="20" rx="3" fill="#e0673a"/>
+<text x="848.0" y="80" font-size="12" fill="#374151">535</text>
+<text x="140" y="110" text-anchor="end" font-size="12" fill="#374151">uid=2642</text>
+<rect x="150" y="94" width="531.4" height="20" rx="3" fill="#e0673a"/>
+<text x="689.4" y="110" font-size="12" fill="#374151">412</text>
+<text x="140" y="140" text-anchor="end" font-size="12" fill="#374151">uid=1810</text>
+<rect x="150" y="124" width="401.1" height="20" rx="3" fill="#e0673a"/>
+<text x="559.1" y="140" font-size="12" fill="#374151">311</text>
+<text x="140" y="170" text-anchor="end" font-size="12" fill="#374151">uid=2028</text>
+<rect x="150" y="154" width="359.8" height="20" rx="3" fill="#e0673a"/>
+<text x="517.8" y="170" font-size="12" fill="#374151">279</text>
+<text x="140" y="200" text-anchor="end" font-size="12" fill="#374151">uid=905</text>
+<rect x="150" y="184" width="340.5" height="20" rx="3" fill="#e0673a"/>
+<text x="498.5" y="200" font-size="12" fill="#374151">264</text>
+<text x="140" y="230" text-anchor="end" font-size="12" fill="#374151">uid=1</text>
+<rect x="150" y="214" width="291.5" height="20" rx="3" fill="#e0673a"/>
+<text x="449.5" y="230" font-size="12" fill="#374151">226</text>
+<text x="140" y="260" text-anchor="end" font-size="12" fill="#374151">uid=4172</text>
+<rect x="150" y="244" width="286.3" height="20" rx="3" fill="#e0673a"/>
+<text x="444.3" y="260" font-size="12" fill="#374151">222</text>
+<text x="140" y="290" text-anchor="end" font-size="12" fill="#374151">uid=7</text>
+<rect x="150" y="274" width="278.6" height="20" rx="3" fill="#e0673a"/>
+<text x="436.6" y="290" font-size="12" fill="#374151">216</text>
+<text x="140" y="320" text-anchor="end" font-size="12" fill="#374151">uid=4197</text>
+<rect x="150" y="304" width="261.8" height="20" rx="3" fill="#e0673a"/>
+<text x="419.8" y="320" font-size="12" fill="#374151">203</text>
+<text x="140" y="350" text-anchor="end" font-size="12" fill="#374151">uid=13</text>
+<rect x="150" y="334" width="246.3" height="20" rx="3" fill="#e0673a"/>
+<text x="404.3" y="350" font-size="12" fill="#374151">191</text>
+<text x="140" y="380" text-anchor="end" font-size="12" fill="#374151">uid=2125</text>
+<rect x="150" y="364" width="232.1" height="20" rx="3" fill="#e0673a"/>
+<text x="390.1" y="380" font-size="12" fill="#374151">180</text>
+<text x="140" y="410" text-anchor="end" font-size="12" fill="#374151">uid=1018</text>
+<rect x="150" y="394" width="230.9" height="20" rx="3" fill="#e0673a"/>
+<text x="388.9" y="410" font-size="12" fill="#374151">179</text>
+<text x="140" y="440" text-anchor="end" font-size="12" fill="#374151">uid=1953</text>
+<rect x="150" y="424" width="212.8" height="20" rx="3" fill="#e0673a"/>
+<text x="370.8" y="440" font-size="12" fill="#374151">165</text>
+<text x="140" y="470" text-anchor="end" font-size="12" fill="#374151">uid=1334</text>
+<rect x="150" y="454" width="211.5" height="20" rx="3" fill="#e0673a"/>
+<text x="369.5" y="470" font-size="12" fill="#374151">164</text>
+<text x="140" y="500" text-anchor="end" font-size="12" fill="#374151">uid=4291</text>
+<rect x="150" y="484" width="203.8" height="20" rx="3" fill="#e0673a"/>
+<text x="361.8" y="500" font-size="12" fill="#374151">158</text>
+<text x="495.0" y="540" text-anchor="middle" font-size="12" fill="#6b7280">被信任次数</text>
+</svg>
